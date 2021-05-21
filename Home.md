@@ -11,7 +11,7 @@ Welcome to the easyToUseHisiSVP wiki!
 1. error: 'OSA_ERROR' was not declared in this scope
 
 这是一个宏定义：
-c++
+
 ```
 #define OSA_ERROR(...) \
   do \
